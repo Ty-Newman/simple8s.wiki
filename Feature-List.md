@@ -69,7 +69,7 @@ A visual Schema can be made using tools like [draw SQL](https://drawsql.app/) or
 #### If Bo3
 - in a best of 3 scenario the 2nd match should always be the Slayer game mode while the other two should be obj types
 - no game mode or map should be repeated
-### If Bo5
+#### If Bo5
 - Slayer must be either the second or third game played
 - Slayer must be the game 5 mode and will be the only mode repeated
 - The other matches will consist of CTF, Oddball and Strongholds
