@@ -6,6 +6,7 @@ A collection of desired features
 
 ### !q Command
 - User should be able to type !q or a similar command to be entered into a queue
+- the queue should be unique in each channel it is called in
 - When a user enters a queue the bot should respond telling them that they are in a queue, who else is already in queue and how many more are needed for the queue to pop
 - a queue should pop once the 8th user enters the queue
 - when a queue pops the bot should @ every user in the q alerting them and asking them to select a mode that will be used for team selection
