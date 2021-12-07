@@ -32,6 +32,8 @@ A collection of desired features
 - once a game is reported each players mmr should be adjusted accordingly
 ### !leaderboard
 - should display the current leader board either as a discord message or a generated webpage (could be restricted to only the top 20 user or sofor a discord message)
+### !status
+- list all users in current queue
 
 ## Admin commands
 ### !cancel
