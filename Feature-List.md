@@ -44,6 +44,8 @@ A collection of desired features
 - takes in a match ID
 - deletes that match from match history
 - adjusts player mmr as needed
+### !clear
+- clears the current q of all users
 
 ## Database
 a discussion should be had about which kind of DB we want to use, for know this section will be written assuming we are using some kind of relation DB like PostgreSQL
